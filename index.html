@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Quiz Interativo — Linguagem HTML</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <style>
+    :root{
+        font-family:Inter,system-ui,sans-serif;
+    }
+    body{
+        background:#bcf8fa;
+        color:#111;
+        max-width:800px;
+        margin:24px auto;
+        padding:18px;
+    }
+    h1{
+        text-align:center;
+        margin-bottom:16px;
+    }
+    .question{
+        background:#fff;
+        padding:16px;
+        border-radius:12px;
+        margin-bottom:16px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.08);
+    }
+    .options label{
+        display:block;
+        padding:6px 10px;
+        margin:4px 0;
+        border:1px solid #ddd;
+        border-radius:8px;
+        cursor:pointer;
+        transition:background 0.3s
+    }
+    .options input{
+        margin-right:6px;
+    }
+    .options label:hover{
+        background:#f0f4ff;
+    }
+    button{background:#2563eb;
+        color:#fff;
+        border:none;
+        border-radius:8px;
+        padding:10px 16px;
+        cursor:pointer;
+        margin-top:8px;
+    }
+    button:hover{
+        background:#1d4ed8;
+    }
+    #result{
+        font-weight:600;
+        text-align:center;
+        margin-top:16px;
+        font-size:1.1rem;
+    }
+    .correct{
+        background:#d1fae5;
+        border-color:#10b981;
+    }
+    .incorrect{
+        background:#fee2e2;
+        border-color:#ef4444;
+    }
+    #controls{
+        text-align:center;
+        margin-top:20px;
+    }
+    .container{
+        display: flex;
+        justify-items: center;
+        height: 70px;
+        gap: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="cemjbc.jpeg" alt="logo do CEMJBC">
+    <h1>Quiz Interativo: Programação para Front-End</h1>
+  </div>
+
+  <br>
+
+  <div id="quiz">
+    <div class="question" data-answer="b">
+      <h3>1. O que significa a sigla HTML?</h3>
+      <div class="options">
+        <label><input type="radio" name="q1" value="a"> HyperTool Mark Layout</label>
+        <label><input type="radio" name="q1" value="b"> HyperText Markup Language</label>
+        <label><input type="radio" name="q1" value="c"> HyperText Makeup Language</label>
+        <label><input type="radio" name="q1" value="d"> HyperText Transfer Protocol</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="a">
+      <h3>2. Qual dessas tags é usada para criar um parágrafo em HTML?</h3>
+      <div class="options">
+        <label><input type="radio" name="q2" value="a"> &lt;p&gt;</label>
+        <label><input type="radio" name="q2" value="b"> &lt;div&gt;</label>
+        <label><input type="radio" name="q2" value="c"> &lt;text&gt;</label>
+        <label><input type="radio" name="q2" value="d"> &lt;span&gt;</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="a">
+      <h3>3. Qual tag é usada para criar um link em HTML?</h3>
+      <div class="options">
+        <label><input type="radio" name="q3" value="a"> &lt;a&gt;</label>
+        <label><input type="radio" name="q3" value="b"> &lt;link&gt;</label>
+        <label><input type="radio" name="q3" value="c"> &lt;href&gt;</label>
+        <label><input type="radio" name="q3" value="d"> &lt;span&gt;</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="b">
+      <h3>4. Qual destas tags é usada para inserir uma imagem?</h3>
+      <div class="options">
+        <label><input type="radio" name="q4" value="a"> &lt;div&gt;</label>
+        <label><input type="radio" name="q4" value="b"> &lt;img&gt;</label>
+        <label><input type="radio" name="q4" value="c"> &lt;form&gt;</label>
+        <label><input type="radio" name="q4" value="d"> &lt;image&gt;</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="c">
+      <h3>5. As tags HTML são:</h3>
+      <div class="options">
+        <label><input type="radio" name="q5" value="a"> Usadas para criar banco de dados</label>
+        <label><input type="radio" name="q5" value="b"> Usadas apenas para estilos visuais</label>
+        <label><input type="radio" name="q5" value="c"> Usadas para estruturar o conteúdo</label>
+        <label><input type="radio" name="q5" value="d"> Usadas para tornar as páginas web interativas e dinâmicas</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="b">
+      <h3>6. Qual elemento define a parte principal visível de uma página?</h3>
+      <div class="options">
+        <label><input type="radio" name="q6" value="a"> &lt;head&gt;</label>
+        <label><input type="radio" name="q6" value="b"> &lt;body&gt;</label>
+        <label><input type="radio" name="q6" value="c"> &lt;main&gt;</label>
+        <label><input type="radio" name="q6" value="d"> &lt;section&gt;</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="a">
+      <h3>7. Qual tag cria um item de lista?</h3>
+      <div class="options">
+        <label><input type="radio" name="q7" value="a"> &lt;li&gt;</label>
+        <label><input type="radio" name="q7" value="b"> &lt;ol&gt;</label>
+        <label><input type="radio" name="q7" value="c"> &lt;ul&gt;</label>
+        <label><input type="radio" name="q7" value="d"> &lt;list&gt;</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="c">
+      <h3>8. Qual atributo é usado para definir o endereço de um link?</h3>
+      <div class="options">
+        <label><input type="radio" name="q8" value="a"> src</label>
+        <label><input type="radio" name="q8" value="b"> link</label>
+        <label><input type="radio" name="q8" value="c"> href</label>
+        <label><input type="radio" name="q8" value="d"> class</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="c">
+      <h3>9. O elemento &lt;head&gt; normalmente contém:</h3>
+      <div class="options">
+        <label><input type="radio" name="q9" value="a"> Somente links para CSS</label>
+        <label><input type="radio" name="q9" value="b"> O conteúdo visível da página</label>
+        <label><input type="radio" name="q9" value="c"> Metadados, título e links para CSS</label>
+        <label><input type="radio" name="q9" value="d"> Scripts para adicionar interatividade à página</label>
+      </div>
+    </div>
+
+    <div class="question" data-answer="a">
+      <h3>10. Qual tag insere uma quebra de linha?</h3>
+      <div class="options">
+        <label><input type="radio" name="q10" value="a"> &lt;br&gt;</label>
+        <label><input type="radio" name="q10" value="b"> &lt;hr&gt;</label>
+        <label><input type="radio" name="q10" value="c"> &lt;line&gt;</label>
+        <label><input type="radio" name="q10" value="d"> &lt;break&gt;</label>
+      </div>
+    </div>
+
+    <div id="controls">
+      <button id="submit">Ver Resultado</button>
+      <button id="reset">Reiniciar Quiz</button>
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script>
+    const submitBtn = document.getElementById('submit');
+    const resetBtn = document.getElementById('reset');
+    const resultDiv = document.getElementById('result');
+
+    submitBtn.addEventListener('click', () => {
+      const questions = document.querySelectorAll('.question');
+      let score = 0;
+
+      questions.forEach((q) => {
+        const answer = q.dataset.answer;
+        const selected = q.querySelector('input[type=radio]:checked');
+        const labels = q.querySelectorAll('label');
+        labels.forEach(l => l.classList.remove('correct', 'incorrect'));
+
+        if (selected) {
+          if (selected.value === answer) {
+            score++;
+            selected.parentElement.classList.add('correct');
+          } else {
+            selected.parentElement.classList.add('incorrect');
+            const correctLabel = q.querySelector(`input[value=${answer}]`).parentElement;
+            correctLabel.classList.add('correct');
+          }
+        }
+      });
+
+      let mensagem = '';
+      const percentual = (score / questions.length) * 100;
+      if (percentual === 100) {
+        mensagem = 'Excelente! Você acertou tudo! 🏆';
+      } else if (percentual >= 70) {
+        mensagem = 'Muito bem! Você foi muito bem! 😄';
+      } else if (percentual >= 40) {
+        mensagem = 'Atenção! Revise um pouco mais. 📘';
+      } else {
+        mensagem = 'Precisa revisar! Continue praticando! 💪';
+      }
+
+      resultDiv.innerHTML = `Você acertou ${score} de ${questions.length} perguntas.<br>${mensagem}`;
+    });
+
+    resetBtn.addEventListener('click', () => {
+      document.querySelectorAll('input[type=radio]').forEach(input => input.checked = false);
+      document.querySelectorAll('label').forEach(label => label.classList.remove('correct','incorrect'));
+      resultDiv.textContent = '';
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  </script>
+  
+</body>
+</html>
